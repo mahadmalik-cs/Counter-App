@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Counter App</title>
+</head>
+<body>
+    <h1>Counter App</h1>
+
+    <h2 id="count">0</h2>
+
+    <button id="inc">increment</button>
+    <button id="dec">decrement</button>
+    <button id="reset">reset</button>
+</body>
+<script>
+    let count = 0
+    let display = document.getElementById("count")
+
+    let increment = document.getElementById("inc")
+    let decrement = document.getElementById("dec")
+    let reset = document.getElementById("reset")
+
+    increment.addEventListener("click" , function(){
+        count++
+        display.innerText = count
+    }) 
+    
+    decrement.addEventListener("click" , function(){
+        count--
+        display.innerText = count
+    })
+
+    reset.addEventListener("click", function(){
+        count = 0
+        display.innerText = count
+    })
+
+</script>
+</html>
